@@ -8,13 +8,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/dseg7-classic/index.css" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.98/build/spline-viewer.js"></script>
+
+
 </head>
 <body>
 
-    <header class="header">  
+    <header class="header">
         <a href="#" class="logo"><span>Lexer Ivan Ortega</span></a>
 
         <ul class="nav-links">
@@ -26,173 +31,227 @@
 
         <i class="fa-solid fa-bars" id="menu-icon"></i>
 
-        <a href="https://github.com/lexerivan14" target="_blank" style="color: inherit;">
-        <button class="visit-btn">Visit Github</button>
+        <a href="https://github.com/lexerivan14" target="_blank" class="visit-btn" style="text-decoration: none; display: inline-block;">
+            Visit Github
         </a>
     </header>
 
     <section id="about" class="about">
-        <div class="about-container">
-            <img src="photo.jpg" alt="Profile Picture">
+        <!-- 4-Column Bento Box Grid Layout -->
+        <div class="bento-grid">
 
-            <div class="info-box">
-                <div class="text">
-                    <h3>Hello, I'm</h3>
-                    <h1>Lexer Ivan Ortega</h1>
-                    <p>Currently pursuing my degree in Computer Engineering, I am passionate about bridging the gap between physical hardware and digital software. I am working toward a stable and impactful career as a web and back-end developer. By combining my academic engineering background with self-taught programming skills, 
-                        I aim to design highly optimized architectures, secure databases, and responsive websites.</p>
-                </div>
-                
-                <div class="btn-group">
-                     <a href="https://docs.google.com/document/d/1xgMsyCYWqgZgueiS7uo-19iWK4p--9rc/edit?usp=sharing&ouid=104780008603631742356&rtpof=true&sd=true" target="_blank" style="color: inherit;">
-                    <div class="btn">Download CV</div>
-                    </a>
-                    <div class="btn">Contact</div>
-                </div>
-
-                <div class="socials">
-                    <a href="https://github.com/lexerivan14" target="_blank" style="color: inherit;">
-                    <i class="fa-brands fa-github"></i>
-                    </a>
-                    <a href="https://www.facebook.com/lexerivan.ortega/" target="_blank" style="color: inherit;">
-                    <i class="fa-brands fa-facebook"></i>
-                    </a>
-                    <a href="https://www.instagram.com/lexer.ivan/" target="_blank" style="color: inherit;">
-                    <i class="fa-brands fa-instagram"></i>
-                    </a>
-                </div>
+            <!-- Profile Picture Card -->
+            <div class="bento-card profile-pic-card">
+                <img src="photo.jpg" alt="Lexer Ivan Ortega">
             </div>
+
+            <!-- Bio Card -->
+            <div class="bento-card bio-card">
+                <h3>Hello, I'm</h3>
+                <h1>Lexer Ivan Ortega</h1>
+                <p>Currently pursuing my degree in Computer Engineering, I am passionate about bridging the gap between physical hardware and digital software. I am working toward a stable and impactful career as a web and back-end developer. By combining my academic engineering background with self-taught programming skills, I aim to design highly optimized architectures, secure databases, and responsive websites.</p>
+            </div>
+
+            <!-- 3D Robot -->
+            <div class="robot-card">
+                <spline-viewer url="https://prod.spline.design/XyorzfSUD3kBKSzD/scene.splinecode"></spline-viewer>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="bento-card action-card">
+                <a href="https://docs.google.com/document/d/1xgMsyCYWqgZgueiS7uo-19iWK4p--9rc/edit?usp=sharing" target="_blank" class="btn">Download CV</a>
+                <a href="mailto:your.email@example.com" class="btn">Contact Me</a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="bento-card social-card socials">
+                <a href="https://github.com/lexerivan14" target="_blank" style="color: inherit;"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.facebook.com/lexerivan.ortega/" target="_blank" style="color: inherit;"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/lexer.ivan/" target="_blank" style="color: inherit;"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+
         </div>
     </section>
-    
+
     <section id="experience" class="experience">
-        <h2 class="section-title">Experience</h2>
+        <h2 class="section-title">Experiences</h2>
 
-        <div class="experience-info">
-            <div class="grid">
-
-                <div class="grid-card">
-                    <i class="fa-solid fa-lightbulb"></i>
-                    <span> TRIZ Workshop </span>
-                    <h3>24 Hours</h3>
-                    <p>TRIZ is a problem-solving, analysis and forecasting tool derived from the study of patterns of invention in the global patent literature. It is a systematic approach for understanding and solving inventive problems.</p>   
-                </div>
-
-                <div class="grid-card">
-                    <i class="fa-solid fa-robot"></i>
-                    <span> MMU Robotic Workshop </span>
-                    <h3>1 Week</h3>
-                    <p>Utilized AutoCAD to create custom 3D models, including a robotic arm. Assembled mechanical components and robotic bases, and programmed them for autonomous tasks using the Arduino IDE.</p>
-                </div>
-                
-                <div class="grid-card">
-                    <i class="fa-solid fa-file-code"></i>
-                    <span> Self-Taught Programmer </span>
-                    <h3>Currently on track</h3>
-                    <p>Self-taught programming skills specifically web development and back-end development through online courses and personal projects.</p>
-                </div>
-
-                <div class="grid-card">
-                    <i class="fa-solid fa-sim-card"></i>
-                    <span> PCB Designing </span>
-                    <h3>1 year</h3>
-                    <p>Academic projects focused on practical hardware design, applying fundamental electronic principles through the use of transistors, rectifiers, motors, and relays.</p>
-                </div>
-
+        <!-- Live Local Time Card -->
+        <div class="bento-card time-card">
+            <div class="digital-clock-topline">
+                <span class="digital-clock-label">Local Time<br>Philippines</span>
+                <div class="digital-clock-indicator"></div>
             </div>
-            
-            
-            <img src="photo.jpg" alt="Experience Image">
+            <div id="live-time" class="digital-clock-time">00<br>00</div>
+            <div id="live-date" class="digital-clock-date">01.JAN</div>
+        </div>
+
+        <!-- The Single Timeline Card -->
+        <div class="bento-card timeline-card">
+
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                <div class="timeline-left">
+                    <h3 class="timeline-date">24 Hours</h3>
+                    <h2 class="timeline-role">TRIZ Workshop</h2>
+                    <span class="timeline-company">Problem Solving & Analysis</span>
+                </div>
+                <div class="timeline-right">
+                    <p>Studied TRIZ as a problem-solving, analysis and forecasting tool derived from the patterns of invention in the global patent literature.</p>
+                    <p>Applied systematic approaches for understanding and solving inventive problems efficiently.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fa-solid fa-robot"></i></div>
+                <div class="timeline-left">
+                    <h3 class="timeline-date">1 Week</h3>
+                    <h2 class="timeline-role">MMU Robotic Workshop</h2>
+                    <span class="timeline-company">AutoCAD & Arduino IDE</span>
+                </div>
+                <div class="timeline-right">
+                    <p>Utilized AutoCAD to create custom 3D models, specifically designing a robotic arm.</p>
+                    <p>Assembled mechanical components and robotic bases, and programmed them for autonomous tasks using the Arduino IDE.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fa-solid fa-file-code"></i></div>
+                <div class="timeline-left">
+                    <h3 class="timeline-date">Currently on track</h3>
+                    <h2 class="timeline-role">Self-Taught Programmer</h2>
+                    <span class="timeline-company">Web & Back-End Dev</span>
+                </div>
+                <div class="timeline-right">
+                    <p>Developing self-taught programming skills through comprehensive online courses and independent personal projects.</p>
+                    <p>Focusing specifically on modern web development frameworks and scalable back-end server architectures.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fa-solid fa-sim-card"></i></div>
+                <div class="timeline-left">
+                    <h3 class="timeline-date">1 Year</h3>
+                    <h2 class="timeline-role">PCB Designing</h2>
+                    <span class="timeline-company">Hardware Design</span>
+                </div>
+                <div class="timeline-right">
+                    <p>Completed academic projects focused on practical hardware design and applying fundamental electronic principles.</p>
+                    <p>Designed and integrated functional circuits utilizing transistors, rectifiers, motors, and relays.</p>
+                </div>
+            </div>
 
         </div>
     </section>
 
     <section id="projects" class="projects">
-        <h2 class = "section-title">Recent Projects</h2>
+        <h2 class="section-title">Recent Projects</h2>
 
-        <div class="projects-grid">
-            <div class="project-card">
-                <img src = "robot arm.jpg" alt "">
-                <h3>Robotic Arm</h3>
-                <p>This project features a custom-built miniature robotic arm designed to demonstrate hardware integration and localized motor control, programmed and calibrated using the Arduino IDE. </p>
-                <div class="btn-group">
-                    <a href="https://drive.google.com/file/d/1pROrNJM2DYQi_YUG5iiue0TIlD4eacge/view?usp=sharing" target="_blank" style="color: inherit;">
-                    <div class="btn">Live Demo</div>
-                    </a>
-                    <a href="https://github.com/lexerivan14/arduino-robotic-arm" target="_blank" style="color: inherit;">
-                    <div class="btn">Github Repo</div>
-                    </a>
+        <div class="bento-card timeline-card">
+
+            <!-- Project 1: Robotic Arm -->
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fa-solid fa-robot"></i></div>
+                <div class="timeline-left">
+                    <h2 class="timeline-role">Robotic Arm</h2>
+                    <div class="tech-stack">
+                        <i class="fa-solid fa-microchip" data-tooltip="Arduino IDE" aria-label="Arduino IDE"></i>
+                        <i class="fa-solid fa-cube" data-tooltip="AutoCAD 3D" aria-label="AutoCAD 3D"></i>
+                        <i class="fa-brands fa-cuttlefish" data-tooltip="C/C++" aria-label="C/C++"></i>
+                    </div>
+                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1rem;">
+                        <a href="https://drive.google.com/file/d/1pROrNJM2DYQi_YUG5iiue0TIlD4eacge/view" target="_blank" class="btn">Live Demo</a>
+                        <a href="https://github.com/lexerivan14/arduino-robotic-arm" target="_blank" class="btn">Github Repo</a>
+                    </div>
+                </div>
+                <div class="timeline-right">
+                    <div class="project-media">
+                        <img src="robot arm.jpg" alt="Robotic Arm">
+                        <video src="robot-arm.mp4" muted loop playsinline preload="metadata"></video>
+                    </div>
+                    <p>A custom-built miniature robotic arm designed to demonstrate hardware integration, programmed and calibrated using the Arduino IDE.</p>
                 </div>
             </div>
 
-            <div class="project-card">
-                <img src = "resistor calc.png" alt "">
-                <h3>Resistor Calculator</h3>
-                <p>A resistor color code calculator is a diagnostic tool that decodes the standard colored bands on through-hole resistors into precise numerical values. By translating these color sequences, it quickly calculates the component's exact base resistance in ohms, tolerance variance, and temperature coefficient, streamlining component identification for circuit design and troubleshooting. </p>
-                <div class="btn-group">
-                    <a href="https://drive.google.com/file/d/1bUe8by3deIAAROKZcxotb_Nw9tNXPyzt/view?usp=sharing" target="_blank" style="color: inherit;">
-                    <div class="btn">Live Demo</div>
-                    </a>
-                     <a href="https://github.com/lexerivan14/resistorcalc" target="_blank" style="color: inherit;">
-                    <div class="btn">Github Repo</div>
-                    </a>
+            <!-- Project 2: Resistor Calculator -->
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fa-solid fa-calculator"></i></div>
+                <div class="timeline-left">
+                    <h2 class="timeline-role">Resistor Calculator</h2>
+                    <div class="tech-stack">
+                        <i class="fa-brands fa-cuttlefish" data-tooltip="C++" aria-label="C++"></i>
+                        <i class="fa-brands fa-windows" data-tooltip="Visual Studio GUI" aria-label="Visual Studio GUI"></i>
+                    </div>
+                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1rem;">
+                        <a href="https://drive.google.com/file/d/1bUe8by3deIAAROKZcxotb_Nw9tNXPyzt/view" target="_blank" class="btn">Live Demo</a>
+                        <a href="https://github.com/lexerivan14/resistorcalc" target="_blank" class="btn">Github Repo</a>
+                    </div>
+                </div>
+                <div class="timeline-right">
+                    <div class="project-media">
+                        <img src="resistor calc.png" alt="Resistor Calculator">
+                        <video src="resistor-calc.mp4" muted loop playsinline preload="metadata"></video>
+                    </div>
+                    <p>A diagnostic tool that decodes standard colored bands on through-hole resistors into precise numerical values for circuit design.</p>
                 </div>
             </div>
 
-            <div class="project-card">
-                <img src = "bulb.png" alt "">
-                <h3>Bulb Switch</h3>
-                <p>This project features a dynamic RGB lighting setup that allows the user to easily switch the bulb's colors. It demonstrates basic hardware control and circuitry, showing how standard electronic components can be wired and programmed to create custom lighting effects.</p>
-                <div class="btn-group">
-                    <a href="https://drive.google.com/file/d/1JBIthoDG-_OeJc6lX68WoUgsvR0KaZcj/view?usp=sharing" target="_blank" style="color: inherit;">
-                    <div class="btn">Live Demo</div>
-                    </a>
-                    <a href="https://github.com/lexerivan14/Bulb-Switch" target="_blank" style="color: inherit;">
-                    <div class="btn">Github Repo</div>
-                    </a>
+            <!-- Project 3: Bulb Switch -->
+            <div class="timeline-item">
+                <div class="timeline-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                <div class="timeline-left">
+                    <h2 class="timeline-role">Bulb Switch</h2>
+                    <div class="tech-stack">
+                        <i class="fa-brands fa-cuttlefish" data-tooltip="C++" aria-label="C++"></i>
+                        <i class="fa-brands fa-windows" data-tooltip="Visual Studio GUI" aria-label="Visual Studio GUI"></i>
+                    </div>
+                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1rem;">
+                        <a href="https://drive.google.com/file/d/1JBIthoDG-_OeJc6lX68WoUgsvR0KaZcj/view" target="_blank" class="btn">Live Demo</a>
+                        <a href="https://github.com/lexerivan14/Bulb-Switch" target="_blank" class="btn">Github Repo</a>
+                    </div>
+                </div>
+                <div class="timeline-right">
+                    <div class="project-media">
+                        <img src="bulb.png" alt="Bulb Switch">
+                        <video src="bulb-switch.mp4" muted loop playsinline preload="metadata"></video>
+                    </div>
+                    <p>This project features a dynamic RGB lighting setup that allows the user to easily switch the bulb's colors using circuitry.</p>
                 </div>
             </div>
+
         </div>
-        
-
     </section>
 
-    <section class = "contact" id = "contact">
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="bento-card contact-card">
             <div class="input-box">
-
-                <h2 class="section-title">Contact Me</h2>  
                 <div class="input">
-                    <input type ="text" placeholder = "example@email.com">
+                    <input type="text" placeholder="example@email.com">
                     <i class="fa-solid fa-envelope"></i>
                 </div>
-
-                <div class="btn">Submit</div>
-
+                <div class="btn submit-btn">Submit</div>
             </div>
+        </div>
     </section>
 
     <footer>
         <ul>
-            <li><a href="#about">About</a>
-            
-            </li>
-            <li><a href="#experience">Experience</a>
-            
-            </li>
-            <li><a href="#projects">Projects</a>
-            
-            </li>
-            <li><a href="#contact">Contact</a>
-            
-            </li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
-
         <p class="copyright">@ All Rights Reserved | Lexer Ivan Ortega</p>
-
     </footer>
-    
 
-    <script src="script.js"></script>                  
-    
+    <!-- Floating video preview box that follows the cursor -->
+    <div id="cursor-video-preview">
+        <video id="preview-video" muted loop playsinline></video>
+    </div>
+
+    <!-- script.js loaded last, after every element it references exists in the DOM -->
+    <script src="script.js"></script>
+
 </body>
 </html>
