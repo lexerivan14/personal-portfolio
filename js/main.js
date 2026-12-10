@@ -82,7 +82,7 @@
   if (modalEl && player && window.bootstrap) {
     const modal = bootstrap.Modal.getOrCreateInstance(modalEl);
 
-    document.querySelectorAll('.project-media[data-video]').forEach((trigger) => {
+    document.querySelectorAll('[data-video]').forEach((trigger) => {
       trigger.addEventListener('click', () => {
         player.src = trigger.dataset.video;
         modalTitle.textContent = trigger.dataset.title || 'Demo';
