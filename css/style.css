@@ -1,0 +1,426 @@
+/* ==========================================================================
+   Lexer Ivan Ortega portfolio
+   Bootstrap 5 handles grid, navbar, buttons and modal.
+   This file sets the design tokens and the few custom pieces on top.
+   ========================================================================== */
+
+/* ---- Tokens -------------------------------------------------------------- */
+:root {
+  --paper: #f6f7f5;      /* page background, cool off-white */
+  --ink: #16201b;        /* text */
+  --muted: #59645e;      /* secondary text */
+  --rule: #d9ded9;       /* hairlines */
+  --mask: #1e6a4c;       /* solder-mask green, the only accent */
+  --mask-dark: #154d37;
+  --mask-tint: #e4ede8;
+
+  --font: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Type scale (major third, 1.25) */
+  --fs-sm: 0.875rem;
+  --fs-base: 1.0625rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5625rem;
+  --fs-name: clamp(3.25rem, 11vw, 8.5rem);
+
+  --space-section: clamp(4rem, 9vw, 7.5rem);
+
+  /* Bootstrap variable overrides */
+  --bs-body-font-family: var(--font);
+  --bs-body-font-size: var(--fs-base);
+  --bs-body-line-height: 1.6;
+  --bs-body-color: var(--ink);
+  --bs-body-bg: var(--paper);
+  --bs-border-color: var(--rule);
+  --bs-link-color-rgb: 30, 106, 76;
+  --bs-link-hover-color-rgb: 21, 77, 55;
+  --bs-emphasis-color: var(--ink);
+}
+
+/* ---- Base ---------------------------------------------------------------- */
+html { scroll-padding-top: 5rem; }
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3 { color: var(--ink); }
+
+p { max-width: 65ch; }
+
+:focus-visible {
+  outline: 2px solid var(--mask);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 1100;
+  padding: 0.5rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 4px;
+}
+.skip-link:focus { top: 1rem; }
+
+/* ---- Buttons ------------------------------------------------------------- */
+.btn {
+  --bs-btn-padding-x: 1.25rem;
+  --bs-btn-padding-y: 0.625rem;
+  --bs-btn-font-weight: 600;
+  --bs-btn-border-radius: 4px;
+  --bs-btn-focus-box-shadow: none;
+}
+.btn-primary {
+  --bs-btn-bg: var(--mask);
+  --bs-btn-border-color: var(--mask);
+  --bs-btn-hover-bg: var(--mask-dark);
+  --bs-btn-hover-border-color: var(--mask-dark);
+  --bs-btn-active-bg: var(--mask-dark);
+  --bs-btn-active-border-color: var(--mask-dark);
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--mask);
+  --bs-btn-border-color: var(--mask);
+  --bs-btn-hover-bg: var(--mask);
+  --bs-btn-hover-border-color: var(--mask);
+  --bs-btn-active-bg: var(--mask-dark);
+  --bs-btn-active-border-color: var(--mask-dark);
+}
+
+/* ---- Navigation ---------------------------------------------------------- */
+.site-nav {
+  background: rgba(246, 247, 245, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+.site-nav.is-scrolled { border-bottom-color: var(--rule); }
+
+.site-nav .navbar-brand {
+  font-weight: 700;
+  font-size: var(--fs-base);
+  color: var(--ink);
+}
+.site-nav .nav-link {
+  color: var(--muted);
+  font-weight: 500;
+}
+.site-nav .nav-link:hover,
+.site-nav .nav-link.active { color: var(--ink); }
+.site-nav .nav-link.active {
+  text-decoration: underline;
+  text-decoration-color: var(--mask);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+.site-nav .navbar-toggler {
+  border-color: var(--rule);
+  padding: 0.375rem 0.5rem;
+}
+.site-nav .navbar-toggler:focus { box-shadow: none; }
+
+@media (max-width: 767.98px) {
+  .site-nav .navbar-nav { padding: 0.75rem 0 0.5rem; }
+}
+
+/* ---- Hero ---------------------------------------------------------------- */
+.hero {
+  padding: clamp(3rem, 8vw, 6rem) 0 var(--space-section);
+  border-bottom: 1px solid var(--rule);
+}
+
+.hero-name {
+  font-size: var(--fs-name);
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  margin: 0 0 2rem;
+}
+
+.hero-lead {
+  font-size: var(--fs-lg);
+  line-height: 1.5;
+  color: var(--muted);
+  max-width: 36ch;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero-clock {
+  margin: 2rem 0 0;
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+.hero-clock time {
+  color: var(--ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.portrait {
+  margin: 0;
+  max-width: 320px;
+}
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 4px;
+}
+@media (min-width: 992px) {
+  .portrait { margin-left: auto; }
+}
+
+/* ---- Sections ------------------------------------------------------------ */
+.section {
+  padding: var(--space-section) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.section-title {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 2rem;
+}
+@media (min-width: 992px) {
+  .section-title {
+    position: sticky;
+    top: 6rem;
+    margin-bottom: 0;
+  }
+}
+
+/* ---- Projects ------------------------------------------------------------ */
+.project { padding-bottom: 3rem; }
+.project + .project {
+  padding-top: 3rem;
+  border-top: 1px solid var(--rule);
+}
+.project:last-child { padding-bottom: 0; }
+
+.project-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--mask-tint);
+  cursor: pointer;
+}
+.project-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+/* Screenshots: the running app sits on the right of the capture, so crop toward it. */
+.project-media img[src$=".png"] { object-position: right center; }
+
+.play-badge {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem 0.375rem 0.625rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  border-radius: 4px;
+}
+.play-badge::before {      /* play triangle */
+  content: "";
+  border-style: solid;
+  border-width: 5px 0 5px 8px;
+  border-color: transparent transparent transparent var(--mask);
+}
+.project-media:hover .play-badge,
+.project-media:focus-visible .play-badge {
+  background: var(--mask);
+  color: #fff;
+}
+.project-media:hover .play-badge::before,
+.project-media:focus-visible .play-badge::before {
+  border-left-color: #fff;
+}
+
+.project-title {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+}
+.tags li {
+  padding: 0.125rem 0.625rem;
+  font-size: var(--fs-sm);
+  color: var(--mask-dark);
+  background: var(--mask-tint);
+  border-radius: 999px;
+}
+
+.project-link {
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+/* ---- Experience: a PCB trace with vias ---------------------------------- */
+.trace {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 2rem;
+  position: relative;
+}
+.trace::before {           /* the copper trace */
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background: var(--mask);
+}
+
+.trace-item { position: relative; }
+.trace-item + .trace-item { margin-top: 2.5rem; }
+.trace-item::before {      /* a via on the trace */
+  content: "";
+  position: absolute;
+  left: -2rem;
+  top: 0.375rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 2px solid var(--mask);
+}
+
+.trace-role {
+  font-size: var(--fs-base);
+  font-weight: 700;
+  margin-bottom: 0.125rem;
+}
+.trace-meta {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+  margin-bottom: 0;
+}
+.trace-item p:last-child { margin-bottom: 0; }
+
+/* ---- Skills -------------------------------------------------------------- */
+.skill-group {
+  font-size: var(--fs-base);
+  font-weight: 700;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid var(--mask);
+}
+.skill-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.skill-list li {
+  padding: 0.375rem 0;
+  color: var(--muted);
+}
+
+/* ---- Contact ------------------------------------------------------------- */
+.section-contact { border-bottom: 0; }
+
+.contact-lead {
+  font-size: var(--fs-lg);
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+.copy-status {
+  font-size: var(--fs-sm);
+  color: var(--mask);
+  font-weight: 600;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 2.5rem 0 0;
+}
+.social-links a {
+  color: var(--ink);
+  font-weight: 500;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--rule);
+}
+.social-links a:hover { text-decoration-color: var(--mask); }
+
+/* ---- Footer -------------------------------------------------------------- */
+.site-footer {
+  padding: 2rem 0;
+  border-top: 1px solid var(--rule);
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+.site-footer a {
+  color: var(--muted);
+  text-underline-offset: 4px;
+}
+.site-footer a:hover { color: var(--ink); }
+
+/* ---- Video modal --------------------------------------------------------- */
+#video-modal .modal-content {
+  background: var(--paper);
+  border: 0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+#video-modal .modal-title {
+  font-size: var(--fs-base);
+  font-weight: 700;
+}
+#video-player {
+  display: block;
+  width: 100%;
+  max-height: 75vh;
+  background: #000;
+}
+
+/* ---- Reduced motion ------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

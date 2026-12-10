@@ -1,257 +1,322 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lexer Ivan Ortega | Computer Engineering Student</title>
+  <meta name="description" content="Lexer Ivan Ortega is a computer engineering student from the Philippines building hardware projects and working toward web and back-end development.">
+  <meta name="theme-color" content="#f6f7f5">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/@fontsource/dseg7-classic/index.css" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
-    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.98/build/spline-viewer.js"></script>
-
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="header">
-        <a href="#" class="logo"><span>Lexer Ivan Ortega</span></a>
-
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-md site-nav sticky-top" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="#top">Lexer Ivan Ortega</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-links"
+              aria-controls="nav-links" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav-links">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
+      </div>
+    </div>
+  </nav>
 
-        <i class="fa-solid fa-bars" id="menu-icon"></i>
+  <main id="main">
 
-        <a href="https://github.com/lexerivan14" target="_blank" class="visit-btn" style="text-decoration: none; display: inline-block;">
-            Visit Github
-        </a>
+    <!-- Hero -->
+    <header id="top" class="hero">
+      <div class="container">
+        <div class="row align-items-end g-5">
+          <div class="col-lg-8">
+            <h1 class="hero-name">Lexer Ivan<br>Ortega</h1>
+            <p class="hero-lead">
+              Computer engineering student in the Philippines. I build circuits, robots and small
+              desktop tools, and I'm working toward a career in web and back-end development.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://docs.google.com/document/d/1xgMsyCYWqgZgueiS7uo-19iWK4p--9rc/edit?usp=sharing"
+                 target="_blank" rel="noopener">View CV</a>
+              <a class="btn btn-outline-primary" href="#contact">Get in touch</a>
+            </div>
+            <p class="hero-clock">
+              It's <time id="manila-time">--:--</time> in Manila right now.
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <figure class="portrait">
+              <img src="assets/img/photo.jpg" alt="Portrait of Lexer Ivan Ortega" width="600" height="600">
+            </figure>
+          </div>
+        </div>
+      </div>
     </header>
 
-    <section id="about" class="about">
-        <!-- 4-Column Bento Box Grid Layout -->
-        <div class="bento-grid">
+    <!-- Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <h2 id="projects-title" class="section-title">Projects</h2>
+          </div>
+          <div class="col-lg-9">
 
-            <!-- Profile Picture Card -->
-            <div class="bento-card profile-pic-card">
-                <img src="photo.jpg" alt="Lexer Ivan Ortega">
-            </div>
+            <article class="project">
+              <div class="row g-4 g-md-5">
+                <div class="col-md-5">
+                  <button type="button" class="project-media" data-video="assets/video/robot-arm.mp4"
+                          data-title="Robotic arm demo" aria-label="Play robotic arm demo video">
+                    <img src="assets/img/robot-arm.jpg" alt="Miniature robotic arm on a workbench"
+                         width="1536" height="2048" loading="lazy">
+                    <span class="play-badge" aria-hidden="true">Play demo</span>
+                  </button>
+                </div>
+                <div class="col-md-7">
+                  <h3 class="project-title">Robotic arm</h3>
+                  <p>
+                    A miniature robotic arm I modelled in AutoCAD, assembled by hand and programmed
+                    in the Arduino IDE to run autonomous movements.
+                  </p>
+                  <ul class="tags" aria-label="Built with">
+                    <li>Arduino</li><li>C/C++</li><li>AutoCAD 3D</li>
+                  </ul>
+                  <a class="project-link" href="https://github.com/lexerivan14/arduino-robotic-arm" target="_blank" rel="noopener">View code on GitHub</a>
+                </div>
+              </div>
+            </article>
 
-            <!-- Bio Card -->
-            <div class="bento-card bio-card">
-                <h3>Hello, I'm</h3>
-                <h1>Lexer Ivan Ortega</h1>
-                <p>Currently pursuing my degree in Computer Engineering, I am passionate about bridging the gap between physical hardware and digital software. I am working toward a stable and impactful career as a web and back-end developer. By combining my academic engineering background with self-taught programming skills, I aim to design highly optimized architectures, secure databases, and responsive websites.</p>
-            </div>
+            <article class="project">
+              <div class="row g-4 g-md-5">
+                <div class="col-md-5">
+                  <button type="button" class="project-media" data-video="assets/video/resistor-calc.mp4"
+                          data-title="Resistor calculator demo" aria-label="Play resistor calculator demo video">
+                    <img src="assets/img/resistor-calc.png" alt="Resistor calculator window showing colour bands and a computed value"
+                         width="1909" height="982" loading="lazy">
+                    <span class="play-badge" aria-hidden="true">Play demo</span>
+                  </button>
+                </div>
+                <div class="col-md-7">
+                  <h3 class="project-title">Resistor calculator</h3>
+                  <p>
+                    A Windows desktop tool that reads the colour bands on a through-hole resistor
+                    and returns its exact value, so circuit work doesn't depend on a lookup chart.
+                  </p>
+                  <ul class="tags" aria-label="Built with">
+                    <li>C++</li><li>Visual Studio</li><li>Windows GUI</li>
+                  </ul>
+                  <a class="project-link" href="https://github.com/lexerivan14/resistorcalc" target="_blank" rel="noopener">View code on GitHub</a>
+                </div>
+              </div>
+            </article>
 
-            <!-- 3D Robot -->
-            <div class="robot-card">
-                <spline-viewer url="https://prod.spline.design/XyorzfSUD3kBKSzD/scene.splinecode"></spline-viewer>
-            </div>
+            <article class="project">
+              <div class="row g-4 g-md-5">
+                <div class="col-md-5">
+                  <button type="button" class="project-media" data-video="assets/video/bulb-switch.mp4"
+                          data-title="Bulb switch demo" aria-label="Play bulb switch demo video">
+                    <img src="assets/img/bulb-switch.png" alt="Bulb switch application controlling an RGB bulb"
+                         width="1914" height="990" loading="lazy">
+                    <span class="play-badge" aria-hidden="true">Play demo</span>
+                  </button>
+                </div>
+                <div class="col-md-7">
+                  <h3 class="project-title">Bulb switch</h3>
+                  <p>
+                    An RGB lighting setup with a desktop control panel. Pick a colour on screen and
+                    the circuit switches the bulb to match.
+                  </p>
+                  <ul class="tags" aria-label="Built with">
+                    <li>C++</li><li>Visual Studio</li><li>Circuitry</li>
+                  </ul>
+                  <a class="project-link" href="https://github.com/lexerivan14/Bulb-Switch" target="_blank" rel="noopener">View code on GitHub</a>
+                </div>
+              </div>
+            </article>
 
-            <!-- Action Buttons -->
-            <div class="bento-card action-card">
-                <a href="https://docs.google.com/document/d/1xgMsyCYWqgZgueiS7uo-19iWK4p--9rc/edit?usp=sharing" target="_blank" class="btn">Download CV</a>
-                <a href="mailto:your.email@example.com" class="btn">Contact Me</a>
-            </div>
-
-            <!-- Social Links -->
-            <div class="bento-card social-card socials">
-                <a href="https://github.com/lexerivan14" target="_blank" style="color: inherit;"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.facebook.com/lexerivan.ortega/" target="_blank" style="color: inherit;"><i class="fa-brands fa-facebook"></i></a>
-                <a href="https://www.instagram.com/lexer.ivan/" target="_blank" style="color: inherit;"><i class="fa-brands fa-instagram"></i></a>
-            </div>
-
+          </div>
         </div>
+      </div>
     </section>
 
-    <section id="experience" class="experience">
-        <h2 class="section-title">Experiences</h2>
-
-        <!-- Live Local Time Card -->
-        <div class="bento-card time-card">
-            <div class="digital-clock-topline">
-                <span class="digital-clock-label">Local Time<br>Philippines</span>
-                <div class="digital-clock-indicator"></div>
-            </div>
-            <div id="live-time" class="digital-clock-time">00<br>00</div>
-            <div id="live-date" class="digital-clock-date">01.JAN</div>
+    <!-- Experience -->
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <h2 id="experience-title" class="section-title">Experience</h2>
+          </div>
+          <div class="col-lg-9">
+            <ol class="trace">
+              <li class="trace-item">
+                <div class="row g-2 g-md-4">
+                  <div class="col-md-4">
+                    <h3 class="trace-role">Self-taught programmer</h3>
+                    <p class="trace-meta">Ongoing</p>
+                  </div>
+                  <div class="col-md-8">
+                    <p>
+                      Learning web and back-end development through online courses and personal
+                      projects, with a focus on modern web frameworks and scalable server architecture.
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li class="trace-item">
+                <div class="row g-2 g-md-4">
+                  <div class="col-md-4">
+                    <h3 class="trace-role">PCB design</h3>
+                    <p class="trace-meta">Academic projects, 1 year</p>
+                  </div>
+                  <div class="col-md-8">
+                    <p>
+                      Designed and built working circuits with transistors, rectifiers, motors and
+                      relays, applying core electronics principles to practical hardware.
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li class="trace-item">
+                <div class="row g-2 g-md-4">
+                  <div class="col-md-4">
+                    <h3 class="trace-role">MMU robotics workshop</h3>
+                    <p class="trace-meta">1 week</p>
+                  </div>
+                  <div class="col-md-8">
+                    <p>
+                      Modelled a robotic arm in AutoCAD, assembled the mechanical parts and base, and
+                      programmed it for autonomous tasks in the Arduino IDE.
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li class="trace-item">
+                <div class="row g-2 g-md-4">
+                  <div class="col-md-4">
+                    <h3 class="trace-role">TRIZ workshop</h3>
+                    <p class="trace-meta">24 hours</p>
+                  </div>
+                  <div class="col-md-8">
+                    <p>
+                      Studied TRIZ, a method for solving inventive problems drawn from patterns in
+                      global patent literature, and practised applying it step by step.
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
         </div>
-
-        <!-- The Single Timeline Card -->
-        <div class="bento-card timeline-card">
-
-            <div class="timeline-item">
-                <div class="timeline-icon"><i class="fa-solid fa-lightbulb"></i></div>
-                <div class="timeline-left">
-                    <h3 class="timeline-date">24 Hours</h3>
-                    <h2 class="timeline-role">TRIZ Workshop</h2>
-                    <span class="timeline-company">Problem Solving & Analysis</span>
-                </div>
-                <div class="timeline-right">
-                    <p>Studied TRIZ as a problem-solving, analysis and forecasting tool derived from the patterns of invention in the global patent literature.</p>
-                    <p>Applied systematic approaches for understanding and solving inventive problems efficiently.</p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-icon"><i class="fa-solid fa-robot"></i></div>
-                <div class="timeline-left">
-                    <h3 class="timeline-date">1 Week</h3>
-                    <h2 class="timeline-role">MMU Robotic Workshop</h2>
-                    <span class="timeline-company">AutoCAD & Arduino IDE</span>
-                </div>
-                <div class="timeline-right">
-                    <p>Utilized AutoCAD to create custom 3D models, specifically designing a robotic arm.</p>
-                    <p>Assembled mechanical components and robotic bases, and programmed them for autonomous tasks using the Arduino IDE.</p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-icon"><i class="fa-solid fa-file-code"></i></div>
-                <div class="timeline-left">
-                    <h3 class="timeline-date">Currently on track</h3>
-                    <h2 class="timeline-role">Self-Taught Programmer</h2>
-                    <span class="timeline-company">Web & Back-End Dev</span>
-                </div>
-                <div class="timeline-right">
-                    <p>Developing self-taught programming skills through comprehensive online courses and independent personal projects.</p>
-                    <p>Focusing specifically on modern web development frameworks and scalable back-end server architectures.</p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-icon"><i class="fa-solid fa-sim-card"></i></div>
-                <div class="timeline-left">
-                    <h3 class="timeline-date">1 Year</h3>
-                    <h2 class="timeline-role">PCB Designing</h2>
-                    <span class="timeline-company">Hardware Design</span>
-                </div>
-                <div class="timeline-right">
-                    <p>Completed academic projects focused on practical hardware design and applying fundamental electronic principles.</p>
-                    <p>Designed and integrated functional circuits utilizing transistors, rectifiers, motors, and relays.</p>
-                </div>
-            </div>
-
-        </div>
+      </div>
     </section>
 
-    <section id="projects" class="projects">
-        <h2 class="section-title">Recent Projects</h2>
-
-        <div class="bento-card timeline-card">
-
-            <!-- Project 1: Robotic Arm -->
-            <div class="timeline-item">
-                <div class="timeline-icon"><i class="fa-solid fa-robot"></i></div>
-                <div class="timeline-left">
-                    <h2 class="timeline-role">Robotic Arm</h2>
-                    <div class="tech-stack">
-                        <i class="fa-solid fa-microchip" data-tooltip="Arduino IDE" aria-label="Arduino IDE"></i>
-                        <i class="fa-solid fa-cube" data-tooltip="AutoCAD 3D" aria-label="AutoCAD 3D"></i>
-                        <i class="fa-brands fa-cuttlefish" data-tooltip="C/C++" aria-label="C/C++"></i>
-                    </div>
-                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1rem;">
-                        <a href="https://drive.google.com/file/d/1pROrNJM2DYQi_YUG5iiue0TIlD4eacge/view" target="_blank" class="btn">Live Demo</a>
-                        <a href="https://github.com/lexerivan14/arduino-robotic-arm" target="_blank" class="btn">Github Repo</a>
-                    </div>
-                </div>
-                <div class="timeline-right">
-                    <div class="project-media">
-                        <img src="robot arm.jpg" alt="Robotic Arm">
-                        <video src="robot-arm.mp4" muted loop playsinline preload="metadata"></video>
-                    </div>
-                    <p>A custom-built miniature robotic arm designed to demonstrate hardware integration, programmed and calibrated using the Arduino IDE.</p>
-                </div>
+    <!-- Skills -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <h2 id="skills-title" class="section-title">Skills</h2>
+          </div>
+          <div class="col-lg-9">
+            <div class="row g-4">
+              <div class="col-sm-6 col-md-4">
+                <h3 class="skill-group">Hardware</h3>
+                <ul class="skill-list">
+                  <li>PCB design</li>
+                  <li>Circuit design</li>
+                  <li>Arduino</li>
+                  <li>AutoCAD 3D modelling</li>
+                </ul>
+              </div>
+              <div class="col-sm-6 col-md-4">
+                <h3 class="skill-group">Software</h3>
+                <ul class="skill-list">
+                  <li>C and C++</li>
+                  <li>Visual Studio desktop apps</li>
+                  <li>HTML, CSS and JavaScript</li>
+                  <li>Bootstrap</li>
+                </ul>
+              </div>
+              <div class="col-sm-6 col-md-4">
+                <h3 class="skill-group">Currently learning</h3>
+                <ul class="skill-list">
+                  <li>Back-end development</li>
+                  <li>Databases</li>
+                  <li>Server architecture</li>
+                </ul>
+              </div>
             </div>
-
-            <!-- Project 2: Resistor Calculator -->
-            <div class="timeline-item">
-                <div class="timeline-icon"><i class="fa-solid fa-calculator"></i></div>
-                <div class="timeline-left">
-                    <h2 class="timeline-role">Resistor Calculator</h2>
-                    <div class="tech-stack">
-                        <i class="fa-brands fa-cuttlefish" data-tooltip="C++" aria-label="C++"></i>
-                        <i class="fa-brands fa-windows" data-tooltip="Visual Studio GUI" aria-label="Visual Studio GUI"></i>
-                    </div>
-                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1rem;">
-                        <a href="https://drive.google.com/file/d/1bUe8by3deIAAROKZcxotb_Nw9tNXPyzt/view" target="_blank" class="btn">Live Demo</a>
-                        <a href="https://github.com/lexerivan14/resistorcalc" target="_blank" class="btn">Github Repo</a>
-                    </div>
-                </div>
-                <div class="timeline-right">
-                    <div class="project-media">
-                        <img src="resistor calc.png" alt="Resistor Calculator">
-                        <video src="resistor-calc.mp4" muted loop playsinline preload="metadata"></video>
-                    </div>
-                    <p>A diagnostic tool that decodes standard colored bands on through-hole resistors into precise numerical values for circuit design.</p>
-                </div>
-            </div>
-
-            <!-- Project 3: Bulb Switch -->
-            <div class="timeline-item">
-                <div class="timeline-icon"><i class="fa-solid fa-lightbulb"></i></div>
-                <div class="timeline-left">
-                    <h2 class="timeline-role">Bulb Switch</h2>
-                    <div class="tech-stack">
-                        <i class="fa-brands fa-cuttlefish" data-tooltip="C++" aria-label="C++"></i>
-                        <i class="fa-brands fa-windows" data-tooltip="Visual Studio GUI" aria-label="Visual Studio GUI"></i>
-                    </div>
-                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1rem;">
-                        <a href="https://drive.google.com/file/d/1JBIthoDG-_OeJc6lX68WoUgsvR0KaZcj/view" target="_blank" class="btn">Live Demo</a>
-                        <a href="https://github.com/lexerivan14/Bulb-Switch" target="_blank" class="btn">Github Repo</a>
-                    </div>
-                </div>
-                <div class="timeline-right">
-                    <div class="project-media">
-                        <img src="bulb.png" alt="Bulb Switch">
-                        <video src="bulb-switch.mp4" muted loop playsinline preload="metadata"></video>
-                    </div>
-                    <p>This project features a dynamic RGB lighting setup that allows the user to easily switch the bulb's colors using circuitry.</p>
-                </div>
-            </div>
-
+          </div>
         </div>
+      </div>
     </section>
 
-    <section class="contact" id="contact">
-        <h2 class="section-title">Contact Me</h2>
-        <div class="bento-card contact-card">
-            <div class="input-box">
-                <div class="input">
-                    <input type="text" placeholder="example@email.com">
-                    <i class="fa-solid fa-envelope"></i>
-                </div>
-                <div class="btn submit-btn">Submit</div>
+    <!-- Contact -->
+    <section id="contact" class="section section-contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <h2 id="contact-title" class="section-title">Contact</h2>
+          </div>
+          <div class="col-lg-9">
+            <p class="contact-lead">
+              Open to internships and junior web or back-end roles. Email is the fastest way to reach me.
+            </p>
+            <!-- Set your email address once, in data-email. main.js applies it to both buttons. -->
+            <div class="contact-actions" id="contact-email" data-email="your.email@example.com">
+              <a class="btn btn-primary" id="email-link" href="mailto:your.email@example.com">Send an email</a>
+              <button type="button" class="btn btn-outline-primary" id="copy-email">Copy email address</button>
+              <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
             </div>
+            <ul class="social-links">
+              <li><a href="https://github.com/lexerivan14" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://www.facebook.com/lexerivan.ortega/" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="https://www.instagram.com/lexer.ivan/" target="_blank" rel="noopener">Instagram</a></li>
+            </ul>
+          </div>
         </div>
+      </div>
     </section>
 
-    <footer>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <p class="copyright">@ All Rights Reserved | Lexer Ivan Ortega</p>
-    </footer>
+  </main>
 
-    <!-- Floating video preview box that follows the cursor -->
-    <div id="cursor-video-preview">
-        <video id="preview-video" muted loop playsinline></video>
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+      <p class="mb-0">&copy; <span id="year">2026</span> Lexer Ivan Ortega</p>
+      <a href="#top">Back to top</a>
     </div>
+  </footer>
 
-    <!-- script.js loaded last, after every element it references exists in the DOM -->
-    <script src="script.js"></script>
+  <!-- Project demo video: one shared modal, source set by main.js -->
+  <div class="modal fade" id="video-modal" tabindex="-1" aria-labelledby="video-modal-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="video-modal-title">Demo</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close video"></button>
+        </div>
+        <div class="modal-body p-0">
+          <video id="video-player" controls playsinline preload="none"></video>
+        </div>
+      </div>
+    </div>
+  </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
