@@ -8,34 +8,8 @@
   const year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 
-  // ---- Manila local time ---------------------------------------------------
-  const clock = document.getElementById('manila-time');
-  if (clock) {
-    const fmt = new Intl.DateTimeFormat('en-GB', {
-      timeZone: 'Asia/Manila',
-      hour: '2-digit',
-      minute: '2-digit',
-      hour12: false,
-    });
-    const tick = () => {
-      const now = new Date();
-      clock.textContent = fmt.format(now);
-      clock.dateTime = now.toISOString();
-    };
-    tick();
-    // Minute resolution is enough; refresh every 15 s to stay close to the boundary.
-    setInterval(tick, 15000);
-  }
-
-  // ---- Navbar: hairline once scrolled, close mobile menu on link tap ---------
-  const nav = document.querySelector('.site-nav');
+  // ---- Navbar: close the mobile menu after a link tap -----------------------
   const menu = document.getElementById('nav-links');
-
-  if (nav) {
-    const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-  }
 
   if (menu && window.bootstrap) {
     const collapse = bootstrap.Collapse.getOrCreateInstance(menu, { toggle: false });
