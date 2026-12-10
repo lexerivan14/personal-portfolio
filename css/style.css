@@ -202,70 +202,79 @@ p { max-width: 65ch; }
   }
 }
 
-/* ---- Projects ------------------------------------------------------------ */
-.project { padding-bottom: 3rem; }
-.project + .project {
-  padding-top: 3rem;
+/* ---- About ---------------------------------------------------------------- */
+.about-lead {
+  font-size: var(--fs-lg);
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+}
+.about-body { color: var(--muted); }
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0 0;
+  padding-top: 1.5rem;
   border-top: 1px solid var(--rule);
 }
-.project:last-child { padding-bottom: 0; }
-
-.project-media {
-  position: relative;
-  display: block;
-  width: 100%;
-  padding: 0;
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  overflow: hidden;
-  background: var(--mask-tint);
-  cursor: pointer;
+.facts dt {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--muted);
 }
-.project-media img {
+.facts dd {
+  margin: 0.25rem 0 0;
+  font-weight: 600;
+}
+
+/* ---- Featured projects ------------------------------------------------------ */
+.feature + .feature {
+  margin-top: 4.5rem;
+  padding-top: 4.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.feature-media {
+  display: block;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.feature-media:hover,
+.feature-media:focus-visible {
+  border-color: var(--mask);
+  transform: translateY(-2px);
+}
+.feature-media img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-/* Screenshots: the running app sits on the right of the capture, so crop toward it. */
-.project-media img[src$=".png"] { object-position: right center; }
-
-.play-badge {
-  position: absolute;
-  left: 0.75rem;
-  bottom: 0.75rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.375rem 0.75rem 0.375rem 0.625rem;
-  background: var(--paper);
-  color: var(--ink);
-  font-size: var(--fs-sm);
-  font-weight: 600;
-  border-radius: 4px;
-}
-.play-badge::before {      /* play triangle */
-  content: "";
-  border-style: solid;
-  border-width: 5px 0 5px 8px;
-  border-color: transparent transparent transparent var(--mask);
-}
-.project-media:hover .play-badge,
-.project-media:focus-visible .play-badge {
-  background: var(--mask);
-  color: #fff;
-}
-.project-media:hover .play-badge::before,
-.project-media:focus-visible .play-badge::before {
-  border-left-color: #fff;
 }
 
-.project-title {
-  font-size: var(--fs-lg);
+.feature-body { margin-top: 0.5rem; }
+.feature-body > [class*="col-"] { padding-top: 1.5rem; }
+
+.feature-title {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.75rem;
+}
+.feature-subtitle {
+  font-size: var(--fs-base);
   font-weight: 700;
   margin-bottom: 0.75rem;
 }
+.feature-list {
+  padding-left: 1.1rem;
+  margin: 0;
+  color: var(--muted);
+}
+.feature-list li + li { margin-top: 0.4rem; }
+.feature-list li::marker { color: var(--mask); }
 
 .tags {
   display: flex;
@@ -286,9 +295,64 @@ p { max-width: 65ch; }
 .project-link {
   font-weight: 600;
   text-underline-offset: 4px;
+  transition: text-underline-offset 0.2s ease;
 }
+.project-link:hover { text-underline-offset: 6px; }
 
-/* ---- Experience: a PCB trace with vias ---------------------------------- */
+/* ---- More projects ---------------------------------------------------------- */
+.more-title {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  margin: 5rem 0 0.5rem;
+}
+.more-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.more-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.more-item:last-child { border-bottom: 0; }
+.more-item > div:first-child { flex: 1 1 28rem; }
+.more-name {
+  font-size: var(--fs-base);
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+.more-item p { margin-bottom: 0.25rem; }
+.more-tech {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+.more-links {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.more-links a,
+.link-button {
+  color: var(--mask);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.link-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+}
+.link-button:hover,
+.more-links a:hover { color: var(--mask-dark); }
+
+/* ---- Background: a PCB trace with vias -------------------------------------- */
 .trace {
   list-style: none;
   margin: 0;
@@ -330,6 +394,12 @@ p { max-width: 65ch; }
   margin-bottom: 0;
 }
 .trace-item p:last-child { margin-bottom: 0; }
+.trace-list {
+  padding-left: 1.1rem;
+  margin: 0;
+  color: var(--muted);
+}
+.trace-list li::marker { color: var(--mask); }
 
 /* ---- Skills -------------------------------------------------------------- */
 .skill-group {

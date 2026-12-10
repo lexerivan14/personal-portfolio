@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lexer Ivan Ortega | Computer Engineering Student</title>
-  <meta name="description" content="Lexer Ivan Ortega is a computer engineering student from the Philippines building hardware projects and working toward web and back-end development.">
+  <title>Lexer Ivan Ortega | Computer Engineering Student and Junior Full-Stack Developer</title>
+  <meta name="description" content="Lexer Ivan Ortega is a 3rd-year Computer Engineering student at De La Salle University – Dasmariñas seeking an OJT position as a junior full-stack developer.">
   <meta name="theme-color" content="#f6f7f5">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,9 +27,10 @@
       </button>
       <div class="collapse navbar-collapse" id="nav-links">
         <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#background">Background</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -45,16 +46,16 @@
           <div class="col-lg-8">
             <h1 class="hero-name">Lexer Ivan<br>Ortega</h1>
             <p class="hero-lead">
-              Computer engineering student in the Philippines. I build circuits, robots and small
-              desktop tools, and I'm working toward a career in web and back-end development.
+              Computer engineering student and junior full-stack developer. I build web apps,
+              chat bots and the circuit boards they could run on.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="https://docs.google.com/document/d/1xgMsyCYWqgZgueiS7uo-19iWK4p--9rc/edit?usp=sharing"
+              <a class="btn btn-primary" href="#projects">See my projects</a>
+              <a class="btn btn-outline-primary" href="https://docs.google.com/document/d/1xgMsyCYWqgZgueiS7uo-19iWK4p--9rc/edit?usp=sharing"
                  target="_blank" rel="noopener">View CV</a>
-              <a class="btn btn-outline-primary" href="#contact">Get in touch</a>
             </div>
             <p class="hero-clock">
-              It's <time id="manila-time">--:--</time> in Manila right now.
+              It's <time id="manila-time">--:--</time> in Dasmariñas, Cavite right now.
             </p>
           </div>
           <div class="col-lg-4">
@@ -66,158 +67,183 @@
       </div>
     </header>
 
-    <!-- Projects -->
-    <section id="projects" class="section" aria-labelledby="projects-title">
+    <!-- About -->
+    <section id="about" class="section" aria-labelledby="about-title">
       <div class="container">
         <div class="row">
           <div class="col-lg-3">
-            <h2 id="projects-title" class="section-title">Projects</h2>
+            <h2 id="about-title" class="section-title">About</h2>
           </div>
           <div class="col-lg-9">
-
-            <article class="project">
-              <div class="row g-4 g-md-5">
-                <div class="col-md-5">
-                  <button type="button" class="project-media" data-video="assets/video/robot-arm.mp4"
-                          data-title="Robotic arm demo" aria-label="Play robotic arm demo video">
-                    <img src="assets/img/robot-arm.jpg" alt="Miniature robotic arm on a workbench"
-                         width="1536" height="2048" loading="lazy">
-                    <span class="play-badge" aria-hidden="true">Play demo</span>
-                  </button>
-                </div>
-                <div class="col-md-7">
-                  <h3 class="project-title">Robotic arm</h3>
-                  <p>
-                    A miniature robotic arm I modelled in AutoCAD, assembled by hand and programmed
-                    in the Arduino IDE to run autonomous movements.
-                  </p>
-                  <ul class="tags" aria-label="Built with">
-                    <li>Arduino</li><li>C/C++</li><li>AutoCAD 3D</li>
-                  </ul>
-                  <a class="project-link" href="https://github.com/lexerivan14/arduino-robotic-arm" target="_blank" rel="noopener">View code on GitHub</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="project">
-              <div class="row g-4 g-md-5">
-                <div class="col-md-5">
-                  <button type="button" class="project-media" data-video="assets/video/resistor-calc.mp4"
-                          data-title="Resistor calculator demo" aria-label="Play resistor calculator demo video">
-                    <img src="assets/img/resistor-calc.png" alt="Resistor calculator window showing colour bands and a computed value"
-                         width="1909" height="982" loading="lazy">
-                    <span class="play-badge" aria-hidden="true">Play demo</span>
-                  </button>
-                </div>
-                <div class="col-md-7">
-                  <h3 class="project-title">Resistor calculator</h3>
-                  <p>
-                    A Windows desktop tool that reads the colour bands on a through-hole resistor
-                    and returns its exact value, so circuit work doesn't depend on a lookup chart.
-                  </p>
-                  <ul class="tags" aria-label="Built with">
-                    <li>C++</li><li>Visual Studio</li><li>Windows GUI</li>
-                  </ul>
-                  <a class="project-link" href="https://github.com/lexerivan14/resistorcalc" target="_blank" rel="noopener">View code on GitHub</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="project">
-              <div class="row g-4 g-md-5">
-                <div class="col-md-5">
-                  <button type="button" class="project-media" data-video="assets/video/bulb-switch.mp4"
-                          data-title="Bulb switch demo" aria-label="Play bulb switch demo video">
-                    <img src="assets/img/bulb-switch.png" alt="Bulb switch application controlling an RGB bulb"
-                         width="1914" height="990" loading="lazy">
-                    <span class="play-badge" aria-hidden="true">Play demo</span>
-                  </button>
-                </div>
-                <div class="col-md-7">
-                  <h3 class="project-title">Bulb switch</h3>
-                  <p>
-                    An RGB lighting setup with a desktop control panel. Pick a colour on screen and
-                    the circuit switches the bulb to match.
-                  </p>
-                  <ul class="tags" aria-label="Built with">
-                    <li>C++</li><li>Visual Studio</li><li>Circuitry</li>
-                  </ul>
-                  <a class="project-link" href="https://github.com/lexerivan14/Bulb-Switch" target="_blank" rel="noopener">View code on GitHub</a>
-                </div>
-              </div>
-            </article>
-
+            <p class="about-lead">
+              I'm a 3rd-year Computer Engineering student at De La Salle University – Dasmariñas,
+              looking for an OJT position in the software industry as a junior full-stack developer.
+            </p>
+            <p class="about-body">
+              My hands-on experience comes from coursework and personal projects: web applications
+              backed by relational databases, Discord bots that work with live map and weather data,
+              and printed circuit boards I design, etch and solder myself.
+            </p>
+            <dl class="facts">
+              <div><dt>Studying</dt><dd>BS Computer Engineering, graduating May 2028</dd></div>
+              <div><dt>Based in</dt><dd>Dasmariñas, Cavite, Philippines</dd></div>
+              <div><dt>Looking for</dt><dd>OJT as a junior full-stack developer</dd></div>
+            </dl>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Experience -->
-    <section id="experience" class="section" aria-labelledby="experience-title">
+    <!-- Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
       <div class="container">
         <div class="row">
           <div class="col-lg-3">
-            <h2 id="experience-title" class="section-title">Experience</h2>
+            <h2 id="projects-title" class="section-title">Featured projects</h2>
           </div>
           <div class="col-lg-9">
-            <ol class="trace">
-              <li class="trace-item">
-                <div class="row g-2 g-md-4">
-                  <div class="col-md-4">
-                    <h3 class="trace-role">Self-taught programmer</h3>
-                    <p class="trace-meta">Ongoing</p>
-                  </div>
-                  <div class="col-md-8">
-                    <p>
-                      Learning web and back-end development through online courses and personal
-                      projects, with a focus on modern web frameworks and scalable server architecture.
-                    </p>
-                  </div>
+
+            <!-- Featured: Collaborative Whiteboard -->
+            <article class="feature" aria-labelledby="wb-title">
+              <a class="feature-media" href="https://github.com/lexerivan14/Collaborative-Whiteboard" target="_blank" rel="noopener"
+                 aria-label="Collaborative Whiteboard on GitHub">
+                <img src="assets/img/collaborative-whiteboard.jpg"
+                     alt="Collaborative Whiteboard with a rectangle, arrow, ellipse, freehand line and a sticky note on a dotted canvas"
+                     width="1440" height="900" loading="lazy">
+              </a>
+              <div class="row g-4 g-md-5 feature-body">
+                <div class="col-md-6">
+                  <h3 id="wb-title" class="feature-title">Collaborative Whiteboard</h3>
+                  <p>
+                    A whiteboard you can draw on alone or together in real time. Share a board as an
+                    edit link or a view-only link, and changes made offline sync when you reconnect.
+                  </p>
+                  <ul class="tags" aria-label="Built with">
+                    <li>JavaScript</li><li>HTML Canvas</li><li>Yjs</li><li>WebSockets</li><li>Node.js</li><li>Vite</li><li>Vitest</li>
+                  </ul>
+                  <a class="project-link" href="https://github.com/lexerivan14/Collaborative-Whiteboard" target="_blank" rel="noopener">View code on GitHub</a>
+                </div>
+                <div class="col-md-6">
+                  <h4 class="feature-subtitle">Key features</h4>
+                  <ul class="feature-list">
+                    <li>Pen, shapes, arrows, text, sticky notes and an eraser, each with a keyboard shortcut</li>
+                    <li>Live collaboration through edit and view-only room links</li>
+                    <li>Works offline in the browser and syncs on reconnect</li>
+                    <li>Undo and redo, copy and paste between boards, pan and zoom</li>
+                    <li>Import and export as JSON or PNG</li>
+                    <li>Server checks every change, with rate limits and a strict Content-Security-Policy</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Featured: Kusina Pickle Club -->
+            <article class="feature" aria-labelledby="kpc-title">
+              <a class="feature-media" href="https://github.com/lexerivan14/Kusina-Pickle-Club" target="_blank" rel="noopener"
+                 aria-label="Kusina Pickle Club on GitHub">
+                <img src="assets/img/kusina-pickle-club.jpg"
+                     alt="Kusina Pickle Club home page with the headline Own the kitchen and a pickleball court illustration"
+                     width="1440" height="900" loading="lazy">
+              </a>
+              <div class="row g-4 g-md-5 feature-body">
+                <div class="col-md-6">
+                  <h3 id="kpc-title" class="feature-title">Kusina Pickle Club</h3>
+                  <p>
+                    A full-stack web app for a pickleball club in Dasmariñas, Cavite. It brings court
+                    reservations, open-play sign-ups and daily venue management into one site for
+                    players and the facility manager.
+                  </p>
+                  <ul class="tags" aria-label="Built with">
+                    <li>PHP</li><li>SQL Server</li><li>Bootstrap 5</li><li>HTML</li><li>CSS</li>
+                  </ul>
+                  <a class="project-link" href="https://github.com/lexerivan14/Kusina-Pickle-Club" target="_blank" rel="noopener">View code on GitHub</a>
+                </div>
+                <div class="col-md-6">
+                  <h4 class="feature-subtitle">Key features</h4>
+                  <ul class="feature-list">
+                    <li>Search courts by name, location and date, with hour-by-hour availability</li>
+                    <li>Book and cancel courts, with receipts in the player dashboard</li>
+                    <li>Browse open plays by date and venue, then join or leave</li>
+                    <li>Player accounts with profile editing and photos</li>
+                    <li>Manager dashboard to add courts and open plays and block hours</li>
+                    <li>Hashed passwords, CSRF protection and log-in attempt limits</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Other projects -->
+            <h3 class="more-title">More projects</h3>
+            <ul class="more-list">
+              <li class="more-item">
+                <div>
+                  <h4 class="more-name">Traffic routing Discord bot</h4>
+                  <p>Traffic-aware route recommendations with the Google Maps Geocoding and Routes APIs. Labels jams and slow segments along a route and compares alternatives.</p>
+                  <p class="more-tech">Python, Google Maps APIs, Discord</p>
+                </div>
+                <div class="more-links">
+                  <a href="https://github.com/lexerivan14/traffic-discord-chatbot" target="_blank" rel="noopener">Code</a>
                 </div>
               </li>
-              <li class="trace-item">
-                <div class="row g-2 g-md-4">
-                  <div class="col-md-4">
-                    <h3 class="trace-role">PCB design</h3>
-                    <p class="trace-meta">Academic projects, 1 year</p>
-                  </div>
-                  <div class="col-md-8">
-                    <p>
-                      Designed and built working circuits with transistors, rectifiers, motors and
-                      relays, applying core electronics principles to practical hardware.
-                    </p>
-                  </div>
+              <li class="more-item">
+                <div>
+                  <h4 class="more-name">Weather and hazard advisory Discord bot</h4>
+                  <p>Real-time Philippine weather from OpenWeatherMap, with PAGASA-based wind signal and rainfall warning levels and saved user locations.</p>
+                  <p class="more-tech">Python, OpenWeatherMap API, Discord</p>
+                </div>
+                <div class="more-links">
+                  <a href="https://github.com/lexerivan14/weather-discord-chatbot" target="_blank" rel="noopener">Code</a>
                 </div>
               </li>
-              <li class="trace-item">
-                <div class="row g-2 g-md-4">
-                  <div class="col-md-4">
-                    <h3 class="trace-role">MMU robotics workshop</h3>
-                    <p class="trace-meta">1 week</p>
-                  </div>
-                  <div class="col-md-8">
-                    <p>
-                      Modelled a robotic arm in AutoCAD, assembled the mechanical parts and base, and
-                      programmed it for autonomous tasks in the Arduino IDE.
-                    </p>
-                  </div>
+              <li class="more-item">
+                <div>
+                  <h4 class="more-name">Database management system and web interface</h4>
+                  <p>Relational tables, triggers and stored procedures in SQL Server, with a web interface to query and process operational data.</p>
+                  <p class="more-tech">SQL Server (SSMS), PHP, HTML, CSS, JavaScript</p>
                 </div>
               </li>
-              <li class="trace-item">
-                <div class="row g-2 g-md-4">
-                  <div class="col-md-4">
-                    <h3 class="trace-role">TRIZ workshop</h3>
-                    <p class="trace-meta">24 hours</p>
-                  </div>
-                  <div class="col-md-8">
-                    <p>
-                      Studied TRIZ, a method for solving inventive problems drawn from patterns in
-                      global patent literature, and practised applying it step by step.
-                    </p>
-                  </div>
+              <li class="more-item">
+                <div>
+                  <h4 class="more-name">PCB design and prototyping</h4>
+                  <p>Schematics and board layouts in KiCad and EAGLE CAD, fabricated with UV exposure and chemical etching, then assembled and tested with a multimeter.</p>
+                  <p class="more-tech">KiCad, EAGLE CAD, soldering</p>
                 </div>
               </li>
-            </ol>
+              <li class="more-item">
+                <div>
+                  <h4 class="more-name">Robotic arm</h4>
+                  <p>Arduino robotic arm with a custom claw, programmed in C to drive servo motors for precise grip and motion.</p>
+                  <p class="more-tech">Arduino, C, AutoCAD</p>
+                </div>
+                <div class="more-links">
+                  <button type="button" class="link-button" data-video="assets/video/robot-arm.mp4" data-title="Robotic arm demo">Watch demo</button>
+                  <a href="https://github.com/lexerivan14/arduino-robotic-arm" target="_blank" rel="noopener">Code</a>
+                </div>
+              </li>
+              <li class="more-item">
+                <div>
+                  <h4 class="more-name">Resistor calculator</h4>
+                  <p>Windows desktop tool that turns the colour bands on a through-hole resistor into its value.</p>
+                  <p class="more-tech">C++, Visual Studio</p>
+                </div>
+                <div class="more-links">
+                  <button type="button" class="link-button" data-video="assets/video/resistor-calc.mp4" data-title="Resistor calculator demo">Watch demo</button>
+                  <a href="https://github.com/lexerivan14/resistor-calculator" target="_blank" rel="noopener">Code</a>
+                </div>
+              </li>
+              <li class="more-item">
+                <div>
+                  <h4 class="more-name">Bulb switch</h4>
+                  <p>RGB lighting setup with a desktop control panel that switches the bulb's colour.</p>
+                  <p class="more-tech">C++, Visual Studio</p>
+                </div>
+                <div class="more-links">
+                  <button type="button" class="link-button" data-video="assets/video/bulb-switch.mp4" data-title="Bulb switch demo">Watch demo</button>
+                  <a href="https://github.com/lexerivan14/bulb-switch" target="_blank" rel="noopener">Code</a>
+                </div>
+              </li>
+            </ul>
+
           </div>
         </div>
       </div>
@@ -233,32 +259,82 @@
           <div class="col-lg-9">
             <div class="row g-4">
               <div class="col-sm-6 col-md-4">
-                <h3 class="skill-group">Hardware</h3>
+                <h3 class="skill-group">Programming and databases</h3>
                 <ul class="skill-list">
-                  <li>PCB design</li>
-                  <li>Circuit design</li>
-                  <li>Arduino</li>
-                  <li>AutoCAD 3D modelling</li>
+                  <li>Python</li>
+                  <li>C++</li>
+                  <li>Java</li>
+                  <li>SQL Server (SSMS)</li>
                 </ul>
               </div>
               <div class="col-sm-6 col-md-4">
-                <h3 class="skill-group">Software</h3>
+                <h3 class="skill-group">Web development</h3>
                 <ul class="skill-list">
-                  <li>C and C++</li>
-                  <li>Visual Studio desktop apps</li>
-                  <li>HTML, CSS and JavaScript</li>
-                  <li>Bootstrap</li>
+                  <li>HTML and CSS</li>
+                  <li>JavaScript</li>
+                  <li>PHP</li>
+                  <li>Bootstrap 5</li>
+                  <li>Node.js</li>
                 </ul>
               </div>
               <div class="col-sm-6 col-md-4">
-                <h3 class="skill-group">Currently learning</h3>
+                <h3 class="skill-group">Hardware and EDA tools</h3>
                 <ul class="skill-list">
-                  <li>Back-end development</li>
-                  <li>Databases</li>
-                  <li>Server architecture</li>
+                  <li>KiCad</li>
+                  <li>EAGLE CAD</li>
+                  <li>PCB layout design</li>
+                  <li>PCB fabrication: UV exposure, chemical etching, soldering</li>
                 </ul>
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Background: education and experience -->
+    <section id="background" class="section" aria-labelledby="background-title">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <h2 id="background-title" class="section-title">Background</h2>
+          </div>
+          <div class="col-lg-9">
+            <ol class="trace">
+              <li class="trace-item">
+                <div class="row g-2 g-md-4">
+                  <div class="col-md-4">
+                    <h3 class="trace-role">MMU Exchange Student Program</h3>
+                    <p class="trace-meta">Multimedia University, 2026 to present</p>
+                  </div>
+                  <div class="col-md-8">
+                    <p>International exchange program with exposure to different academic and engineering practices.</p>
+                    <ul class="trace-list">
+                      <li>Completed a Level 1 TRIZ (Theory of Inventive Problem Solving) workshop</li>
+                      <li>Designed and built an Arduino robotic arm with a custom claw mechanism</li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li class="trace-item">
+                <div class="row g-2 g-md-4">
+                  <div class="col-md-4">
+                    <h3 class="trace-role">De La Salle University – Dasmariñas</h3>
+                    <p class="trace-meta">BS Computer Engineering, expected May 2028</p>
+                  </div>
+                  <div class="col-md-8">
+                    <p>
+                      Relevant coursework: Computer Hardware, Database Management Systems, Software
+                      Engineering and Circuit Analysis.
+                    </p>
+                    <p>
+                      Technical focus: hardware diagnostics, board layout design, programming and
+                      database administration.
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ol>
           </div>
         </div>
       </div>
@@ -273,11 +349,11 @@
           </div>
           <div class="col-lg-9">
             <p class="contact-lead">
-              Open to internships and junior web or back-end roles. Email is the fastest way to reach me.
+              Open to OJT and internship opportunities in software development. Email is the fastest way to reach me.
             </p>
             <!-- Set your email address once, in data-email. main.js applies it to both buttons. -->
             <div class="contact-actions" id="contact-email" data-email="lexerivan29@gmail.com">
-              <a class="btn btn-primary" id="email-link" href="mailto:your.email@example.com">Send an email</a>
+              <a class="btn btn-primary" id="email-link" href="mailto:lexerivan29@gmail.com">Send an email</a>
               <button type="button" class="btn btn-outline-primary" id="copy-email">Copy email address</button>
               <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
             </div>
